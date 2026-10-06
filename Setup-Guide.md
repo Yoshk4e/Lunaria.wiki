@@ -63,7 +63,7 @@ Download **SVCB1** from [archive.org](https://archive.org/details/SVCB1) and ext
 
 ### Move the paks (required)
 
-Move the pak files from the SDK game data folder into the game's content folder:
+Move (or duplicate) the pak files from the SDK game data folder into the game's content folder:
 
 ```
 Silver Palace\SDKGamedata\Paks   ->   Silver Palace\SilverPalace\Content\Paks
